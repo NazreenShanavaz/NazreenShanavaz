@@ -162,6 +162,10 @@ me = {
 </p>
 
 <p align="center">
+  <img src="https://komarev.com/ghpvc/?username=NazreenShanavaz&color=E5EE4E&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
+</p>
+
+<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:A21517,100:0A0A0A&amp;height=90&amp;section=footer&amp;text=curiosity%20over%20comfort.&amp;fontSize=30&amp;fontColor=FFFFFF&amp;fontAlignY=52" width="100%" alt="Curiosity over comfort" />
 </p>
 
